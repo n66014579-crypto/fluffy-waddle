@@ -10,7 +10,7 @@ jobs:
     # ARM64 pool (jobs queue ~15min then get cancelled with zero steps run, runner_id: 0) --
     # githubstatus.com shows no incident for it, but macos-15 is getting instant allocation.
     # If GitHub's macos-latest pool recovers later, macos-latest is the more current choice again.
-    runs-on: macos-15
+    runs-on: macos-latest
     timeout-minutes: 360
     steps:
       - name: Check out this repo (workflow + patch)
